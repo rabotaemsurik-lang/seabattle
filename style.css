@@ -1,0 +1,70 @@
+.container {
+    display: grid;
+    grid-template-columns: 50px repeat(10, 50px);
+    grid-template-rows: 50px repeat(10, 50px);
+    width: max-content;
+    border: 2px solid black;
+    background-image: 
+    linear-gradient(to right, black 1px, transparent 1px),
+    linear-gradient(to bottom, black 1px, transparent 1px);
+    background-size: 50px 50px; 
+    background-position: 50px 50px;
+    background-repeat: repeat;
+    background-color: white; 
+}
+
+.chars, .num {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.empty {
+    background-color: black;
+}
+.num {
+    grid-column: 1; 
+}
+.block1{
+    grid-area: 2/2/3/4;
+    background-color: purple;
+}
+.block2{
+    grid-area: 2/5/5/5;
+    background-color: lime;
+}
+.block3{
+    grid-area: 2/8/2/12;
+    background-color: blue;
+}
+.block4{
+    grid-area: 4/2/8/2;
+    background-color: blue;
+}
+.block5{
+    grid-area: 4/7/4/10;
+    background-color: lime;
+}
+.block6{
+    grid-area: 4/11/6/12;
+    background-color: purple;
+}
+.block7{
+    grid-area: 7/7/9/8;
+    background-color: purple;
+}
+.block8{
+    grid-area: 9/2/10/4;
+    background-color: purple;
+}
+.block9{
+    grid-area: 7/11/10/11;
+    background-color: lime;
+}
+.block10{
+    grid-area: 11/6/11/12;
+    background-color: RED;
+}
